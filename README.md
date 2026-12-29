@@ -16,10 +16,8 @@ Here you'll find some of the projects I developed during my degree, as well as p
 
 ## Currently Learning
 
-- Artificial Intelligence and Generative AI
-- AI Agents and Automation
-- Data Analytics and Machine Learning
-- Cloud Computing
+- Oracle Cloud Infrastructure (OCI) 2026 AI Foundations Associate — In progress
+
 
 ## Beyond Technology
 
